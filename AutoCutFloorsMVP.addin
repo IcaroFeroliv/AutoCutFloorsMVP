@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>AutoCutFloorsMVP</Name>
+		<Assembly>"C:\dev\Revit\AutoCutFloorsMVP\bin\Debug\AutoCutFloorsMVP.dll"</Assembly>
+		<AddInId>8A93180D-A68B-4B86-9361-E7B74B448C9E</AddInId>
+		<FullClassName>AutoCutFloorsMVP.AppExternal</FullClassName>
+		<VendorId>BIMD</VendorId>
+		<VendorDescription>BIMDev Pro - MVP</VendorDescription>
+	</AddIn>
+</RevitAddIns>

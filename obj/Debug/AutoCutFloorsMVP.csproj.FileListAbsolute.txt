@@ -1,0 +1,10 @@
+C:\dev\Revit\AutoCutFloorsMVP\bin\Debug\AutoCutFloorsMVP.dll
+C:\dev\Revit\AutoCutFloorsMVP\bin\Debug\AutoCutFloorsMVP.pdb
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP.csproj.AssemblyReference.cache
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\UI\MainWindow.baml
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\UI\MainWindow.g.cs
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP_MarkupCompile.cache
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP.g.resources
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP.csproj.CoreCompileInputs.cache
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP.dll
+C:\dev\Revit\AutoCutFloorsMVP\obj\Debug\AutoCutFloorsMVP.pdb
